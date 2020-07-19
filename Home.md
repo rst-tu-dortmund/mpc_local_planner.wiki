@@ -1,1 +1,3 @@
-Welcome to the mpc_local_planner wiki!
+# mpc_local_planner Wiki
+
+- [Installation](Installation)
