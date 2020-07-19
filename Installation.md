@@ -6,7 +6,7 @@ You might try to install dependencies using
 ``rosdep install mpc_local_planner``
 
 The most crucial dependency is the [control_box_rst](https://github.com/rst-tu-dortmund/control_box_rst) package.
-It is either available via `sudo apt install ros-DISTRO-mpc-local-planner`
+It is either available via `sudo apt install ros-DISTRO-control-box-rst`
 or you need to build and install it from source following [this guide](https://github.com/rst-tu-dortmund/control_box_rst/wiki/Build-ROS-Package).
 
 _The current package version also depends on the teb_local_planner package._
