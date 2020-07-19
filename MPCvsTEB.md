@@ -1,0 +1,1 @@
+Both [teb_local_planner] and [mpc_local_planner] are realizations of predictive controllers.
